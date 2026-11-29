@@ -39,7 +39,7 @@
     <div>
       <h2>Industries</h2>
       <ul>
-        {% for item in site.nav %}{% if item.children %}{% for c in item.children %}
+        {% for item in site.nav %}{% if item.label == "Industries" %}{% for c in item.children %}
         <li><a href="{{ c.url }}">{{ c.label }}</a></li>
         {% endfor %}{% endif %}{% endfor %}
         <li><a href="/projects/">Projects</a></li>

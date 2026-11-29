@@ -22,6 +22,10 @@
       "url": "/",
       "children": [
         {
+          "label": "Home",
+          "url": "/"
+        },
+        {
           "label": "History",
           "url": "/history/"
         }
@@ -49,6 +53,19 @@
         {
           "label": "Residential",
           "url": "/residential/"
+        }
+      ]
+    },
+    {
+      "label": "What We Do",
+      "children": [
+        {
+          "label": "Construction & Retrofits",
+          "url": "/construction-retrofits/"
+        },
+        {
+          "label": "Service & Maintenance",
+          "url": "/service-maintenance/"
         }
       ]
     },

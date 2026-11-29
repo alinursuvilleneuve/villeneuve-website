@@ -300,3 +300,14 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.12; margin: 0 0 .5em;
 @media (min-width: 1141px) {
   .site-nav .nav-list > .has-sub > .nav-split .nav-drop-icon { padding: 8px 8px 8px 0; margin-left: -6px; border-bottom: 0; }
 }
+
+/* ---------- Band listing the kinds of buildings we have built ---------- */
+.built-band { background: var(--navy); color: #fff; padding: clamp(48px, 6vw, 80px) 0; }
+.built-band h2 { font-size: clamp(26px, 3vw, 36px); margin-bottom: 10px; }
+.built-band p { margin: 0 0 28px; color: var(--sky); max-width: 60ch; }
+.built-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.built-list li { padding: 15px 18px; border: 1px solid rgba(255, 255, 255, .28); border-left: 4px solid var(--red); border-radius: 4px; font-family: var(--font-head); font-weight: 600; font-size: 18px; line-height: 1.25; }
+@media (max-width: 560px) {
+  .built-list { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .built-list li { padding: 12px 12px; font-size: 16px; }
+}

@@ -26,6 +26,20 @@ layout: layouts/base.njk
   </div>
 </section>
 
+{# Optional band listing the kinds of buildings we have built (used on Construction & Retrofits). #}
+{% if built %}
+<section class="built-band">
+  <div class="container">
+    <h2>{{ built.heading }}</h2>
+    <p>{{ built.text }}</p>
+    <ul class="built-list">
+      {% for b in built.types %}<li>{{ b }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
 <section class="section section-soft">
   <div class="container">
     <h2>{{ servicesHeading }}</h2>
