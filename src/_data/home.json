@@ -2,10 +2,6 @@
   "hero": {
     "title": "Your Mechanical Contractor in Northwestern Ontario.",
     "subtitle": "Plumbing, Heating, HVAC & Refrigeration Done Right.",
-    "primaryButton": {
-      "label": "Get Started",
-      "url": "mailto:estimating@villeneuvemechanical.com"
-    },
     "secondaryButton": {
       "label": "Our Services",
       "url": "/#services"
