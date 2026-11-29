@@ -17,14 +17,30 @@
   },
   "hours": "Monday–Friday, 8:00 AM – 4:30 PM",
   "nav": [
-    { "label": "Home", "url": "/" },
-    { "label": "Commercial", "url": "/commercial/" },
-    { "label": "Residential", "url": "/residential/" },
-    { "label": "Industrial", "url": "/industrial/" },
-    { "label": "Projects", "url": "/projects/" }
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Commercial",
+      "url": "/commercial/"
+    },
+    {
+      "label": "Industrial",
+      "url": "/industrial/"
+    },
+    {
+      "label": "Residential",
+      "url": "/residential/"
+    },
+    {
+      "label": "Projects",
+      "url": "/projects/"
+    }
   ],
   "social": {
     "facebook": "https://www.facebook.com/profile.php?id=100065481159438",
     "linkedin": "https://ca.linkedin.com/company/villeneuve-mechanical-ltd"
-  }
+  },
+  "footerBlurb": "Plumbing, heating, HVAC and refrigeration in Thunder Bay and across Northwestern Ontario since 1985."
 }

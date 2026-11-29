@@ -2,11 +2,17 @@
   "hero": {
     "title": "Your Mechanical Contractor in Northwestern Ontario.",
     "subtitle": "Plumbing, Heating, HVAC & Refrigeration Done Right.",
-    "primaryButton": { "label": "Get Started", "url": "/#contact" },
-    "secondaryButton": { "label": "Our Services", "url": "/#services" },
+    "primaryButton": {
+      "label": "Get Started",
+      "url": "/#contact"
+    },
+    "secondaryButton": {
+      "label": "Our Services",
+      "url": "/#services"
+    },
     "photo": {
-      "src": "",
-      "alt": "A. Villeneuve Mechanical service truck at our shop on Harold Crescent, Thunder Bay",
+      "src": "/assets/img/hero-service-van.jpg",
+      "alt": "An A. Villeneuve Mechanical technician at the back of a company service van outside a commercial building",
       "placeholder": "Photo to come: our service truck or shop at 750 Harold Crescent"
     }
   },
@@ -14,5 +20,100 @@
     "heading": "24hr Commercial Emergency Service",
     "line": "Emergency response day or night for our commercial and industrial clients.",
     "residentialNote": "Residential service calls: Monday–Friday, 8:00 AM – 4:30 PM"
+  },
+  "intro": {
+    "eyebrow": "Commercial, industrial & residential mechanical services",
+    "heading": "Trusted partner since 1985.",
+    "text": "We've been at this since 1985, so there isn't much we haven't seen. That's why building owners, contractors and homeowners count on us to design, build, install, service and maintain their plumbing, heating, HVAC and refrigeration systems."
+  },
+  "markets": [
+    {
+      "name": "Commercial",
+      "text": "Plumbing, heating, HVAC and refrigeration",
+      "url": "/commercial/"
+    },
+    {
+      "name": "Institutional",
+      "text": "Government, healthcare and public buildings",
+      "url": "/institutional/"
+    },
+    {
+      "name": "Retail, Food & Beverage",
+      "text": "Retail stores, supermarkets, restaurants and fast food",
+      "url": "/retail-food-beverage/"
+    },
+    {
+      "name": "Industrial",
+      "text": "Plumbing, heating, HVAC, refrigeration and industrial piping",
+      "url": "/industrial/"
+    },
+    {
+      "name": "Residential",
+      "text": "Plumbing, heating and HVAC",
+      "url": "/residential/"
+    }
+  ],
+  "projects": {
+    "heading": "Real projects across Northwestern Ontario.",
+    "text": "Whether it's a new build or a retrofit, our team is ready to get the job done right. We've delivered mechanical systems for institutional and commercial buildings in Thunder Bay and the region, including work for the City of Thunder Bay and projects in Fort Frances.",
+    "button": {
+      "label": "See our projects",
+      "url": "/projects/"
+    },
+    "photo": {
+      "src": "/assets/img/project-piping.jpg",
+      "alt": "Rows of piping on hangers installed by A. Villeneuve Mechanical beneath a commercial building",
+      "placeholder": "Photo to come: a finished project"
+    },
+    "eyebrow": "Our projects"
+  },
+  "statement": "Serving Thunder Bay and Northwestern Ontario since 1985.",
+  "services": [
+    {
+      "icon": "plumbing",
+      "title": "Plumbing",
+      "text": "From a single repair to a complete system for a new building, our plumbers have the experience to handle the job, whatever its size.",
+      "photo": ""
+    },
+    {
+      "icon": "heating",
+      "title": "Heating",
+      "text": "Boilers, heaters and in-floor heating. Our heating team keeps your building warm through a Northwestern Ontario winter.",
+      "photo": ""
+    },
+    {
+      "icon": "hvac",
+      "title": "HVAC",
+      "text": "Our HVAC services deliver the comfort and reliability that protect your people, your building and your equipment.",
+      "photo": ""
+    },
+    {
+      "icon": "refrigeration",
+      "title": "Refrigeration",
+      "text": "Our refrigeration team installs, services and maintains the commercial and industrial systems your business depends on.",
+      "photo": ""
+    },
+    {
+      "icon": "gas",
+      "title": "Natural Gas & Propane",
+      "text": "As a TSSA certified contractor, we install, service and repair natural gas and propane piping and equipment for buildings of every size.",
+      "photo": ""
+    },
+    {
+      "icon": "medgas",
+      "title": "Medical Gas",
+      "text": "We install and service medical gas systems for hospitals, clinics and other healthcare facilities, where reliability matters most.",
+      "photo": ""
+    },
+    {
+      "icon": "backflow",
+      "title": "Backflow Prevention",
+      "text": "As a certified backflow prevention contractor, we install, test and repair the devices that protect your drinking water. We handle the annual testing and five-year assessments that municipal programs such as the City of Thunder Bay's require.",
+      "photo": ""
+    }
+  ],
+  "marketsIntro": {
+    "heading": "Industries we serve",
+    "text": "Drawing on experience that goes back to 1985, we apply what we've learned to every industry we work in. You get quality workmanship and a high level of customer service, in Thunder Bay and across Northwestern Ontario."
   }
 }

@@ -1,0 +1,52 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="footer-logo" href="/">
+        <img src="/assets/img/logo/avm-logo-horizontal-white.svg" alt="{{ site.legalName }}, home" width="850" height="215">
+      </a>
+      <p>{{ site.footerBlurb }}</p>
+      <div class="footer-badges">
+        {# Swap this text badge for the official TSSA badge file when we have it. #}
+        <span class="tssa-badge">TSSA Certified</span>
+        <a class="social" href="{{ site.social.facebook }}" rel="noopener" aria-label="A. Villeneuve Mechanical on Facebook">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M13.5 21v-7.5H16l.4-3h-2.900V8.600c0-.900.3-1.5 1.6-1.500h1.500V4.400c-.300 0-1.2-.100-2.2-.100-2.2 0-3.7 1.3-3.7 3.800v2.400H8.200v3h2.500V21h2.800Z"/></svg>
+        </a>
+        <a class="social" href="{{ site.social.linkedin }}" rel="noopener" aria-label="A. Villeneuve Mechanical on LinkedIn">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M6.5 8.500H3.700V20h2.800V8.500ZM5.1 4a1.650 1.650 0 1 0 0 3.3 1.650 1.650 0 0 0 0-3.300ZM20.3 13.400c0-3.1-1.6-5.1-4.3-5.1-1.3 0-2.3.600-2.9 1.500V8.500h-2.700V20h2.800v-6.100c0-1.6.700-2.7 2.1-2.7 1.3 0 2.1 1 2.1 2.700V20h2.900v-6.600Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h2>Our Office</h2>
+      <address>
+        {{ site.address.street }}<br>
+        {{ site.address.city }}, {{ site.address.province }}, {{ site.address.country }}
+      </address>
+      <p><a class="footer-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a></p>
+      <p class="footer-label">Commercial estimates</p>
+      <p><a href="mailto:{{ site.emails.estimating }}">{{ site.emails.estimating }}</a></p>
+      <p class="footer-label">Service requests</p>
+      <p><a href="mailto:{{ site.emails.service }}">{{ site.emails.service }}</a></p>
+    </div>
+
+    <div>
+      <h2>Office Hours</h2>
+      <p>{{ site.hours }}<br>Closed Saturday and Sunday</p>
+      <p>24hr emergency service for commercial clients at the same number.</p>
+    </div>
+
+    <div>
+      <h2>Services</h2>
+      <ul>
+        {% for item in site.nav %}{% if item.url != "/" %}
+        <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+        {% endif %}{% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© {% year %} {{ site.legalName }}</p>
+  </div>
+</footer>

@@ -25,4 +25,6 @@ The site is currently **staging**: `site.staging` is `true`, `robots.txt` blocks
 
 ## Placeholders still in use
 
-- Hero photo (`src/_data/home.json` → `hero.photo.src`)
+- Hero photo (`src/assets/img/hero-service-van.jpg`): temporary. The van lettering shows the old phone number 622-8835, which must not appear on the launched site. Replace or crop before launch.
+- Projects band photo (`src/assets/img/project-piping.jpg`): placeholder until a finished-project photo is chosen
+- Service card photos on the home page (`src/_data/home.json`): icons for now

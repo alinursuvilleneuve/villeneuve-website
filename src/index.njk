@@ -5,38 +5,109 @@ description: Commercial, residential and industrial plumbing, heating, HVAC and 
 ---
 {% set h = home.hero %}
 <section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-text">
-      <p class="eyebrow">Thunder Bay, Ontario · Since {{ site.founded }}</p>
-      <h1>{{ h.title }}</h1>
-      <p class="hero-sub">{{ h.subtitle }}</p>
-      <div class="hero-buttons">
-        <a class="btn btn-red btn-lg" href="{{ h.primaryButton.url }}">{{ h.primaryButton.label }}</a>
-        <a class="btn btn-outline btn-lg" href="{{ h.secondaryButton.url }}">{{ h.secondaryButton.label }}</a>
-      </div>
+  <div class="hero-text">
+    <p class="eyebrow">Thunder Bay, Ontario · Since {{ site.founded }}</p>
+    <h1>{{ h.title }}</h1>
+    <p class="hero-sub">{{ h.subtitle }}</p>
+    <div class="hero-buttons">
+      <a class="btn btn-red btn-lg" href="{{ h.primaryButton.url }}">{{ h.primaryButton.label }}</a>
+      <a class="btn btn-ghost btn-lg" href="{{ h.secondaryButton.url }}">{{ h.secondaryButton.label }}</a>
     </div>
+  </div>
 
-    <div class="hero-media">
-      {% if h.photo.src %}
-      <img src="{{ h.photo.src }}" alt="{{ h.photo.alt }}" width="1200" height="900">
-      {% else %}
-      <div class="photo-placeholder" role="img" aria-label="{{ h.photo.alt }}">
-        <span>{{ h.photo.placeholder }}</span>
-      </div>
-      {% endif %}
-
-      {% set e = home.emergency %}
-      <aside class="emergency-card" aria-labelledby="emergency-heading">
-        <p class="emergency-tag"><span class="pulse" aria-hidden="true"></span> Day or night</p>
-        <h2 id="emergency-heading">{{ e.heading }}</h2>
-        <p>{{ e.line }}</p>
-        <a class="emergency-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a>
-        <p class="emergency-note">{{ e.residentialNote }}</p>
-      </aside>
+  <div class="hero-photo">
+    {% if h.photo.src %}
+    <img src="{{ h.photo.src }}" alt="{{ h.photo.alt }}" width="1200" height="900">
+    {% else %}
+    <div class="photo-placeholder" role="img" aria-label="{{ h.photo.alt }}">
+      <span>{{ h.photo.placeholder }}</span>
     </div>
+    {% endif %}
   </div>
 </section>
 
-{# Phase 2 continues here: "Trusted partner since 1985", service cards, client logos #}
-<div id="services"></div>
+{% set e = home.emergency %}
+<aside class="emergency" aria-labelledby="emergency-heading">
+  <div class="container emergency-inner">
+    <div class="emergency-text">
+      <h2 id="emergency-heading">{{ e.heading }}</h2>
+      <p>{{ e.line }}</p>
+    </div>
+    <div class="emergency-call">
+      <a class="emergency-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a>
+      <p class="emergency-note">{{ e.residentialNote }}</p>
+    </div>
+  </div>
+</aside>
+
+{% macro photo(ph, w, hgt) %}
+{% if ph.src %}<img src="{{ ph.src }}" alt="{{ ph.alt }}" width="{{ w }}" height="{{ hgt }}" loading="lazy">
+{% else %}<div class="photo-placeholder" role="img" aria-label="{{ ph.alt }}"><span>{{ ph.placeholder }}</span></div>{% endif %}
+{% endmacro %}
+
+{# Intro, then the services as cards. To swap a card icon for a photo, add its path in home.json. #}
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">{{ home.intro.eyebrow }}</p>
+      <h2>{{ home.intro.heading }}</h2>
+      <p>{{ home.intro.text }}</p>
+    </div>
+    <ul class="service-grid">
+      {% for sv in home.services %}
+      <li class="service-card">
+        <div class="service-media">
+          {% if sv.photo %}<img src="{{ sv.photo }}" alt="" loading="lazy">
+          {% else %}<svg aria-hidden="true" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            {%- if sv.icon == "plumbing" %}<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/>
+            {%- elif sv.icon == "heating" %}<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9Z"/>
+            {%- elif sv.icon == "hvac" %}<circle cx="12" cy="12" r="2"/><path d="M12 10c-1-3 0-6 3-6 1 3-1 5-3 6ZM14 12c3-1 6 0 6 3-3 1-5-1-6-3ZM12 14c1 3 0 6-3 6-1-3 1-5 3-6ZM10 12c-3 1-6 0-6-3 3-1 5 1 6 3Z"/>
+            {%- elif sv.icon == "gas" %}<path d="M9 3h6M10 3v3M14 3v3M8 6h8a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2ZM6 12h12"/>
+            {%- elif sv.icon == "medgas" %}<path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6Z"/>
+            {%- elif sv.icon == "backflow" %}<path d="M3 12h11M10 8l4 4-4 4M18 5v14M21 9v6"/>
+            {%- else %}<path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9.5 4 12 6.5 14.5 4M9.5 20l2.500-2.500 2.500 2.500"/>{% endif -%}
+          </svg>{% endif %}
+        </div>
+        <div class="service-body">
+          <h3>{{ sv.title }}</h3>
+          <p>{{ sv.text }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{# Industries we serve, in the order set in home.json #}
+<section class="section">
+  <div class="container markets-grid">
+    <div class="markets-intro">
+      <h2>{{ home.marketsIntro.heading }}</h2>
+      <p>{{ home.marketsIntro.text }}</p>
+    </div>
+    <ul class="market-list">
+      {% for m in home.markets %}
+      <li><a href="{{ m.url }}">
+        <span><strong>{{ m.name }}</strong><span class="market-sub">{{ m.text }}</span></span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{# Projects: photo beside a navy panel #}
+<section class="split">
+  <div class="split-photo">{{ photo(home.projects.photo, 1200, 800) }}</div>
+  <div class="split-text">
+    <p class="kicker">{{ home.projects.eyebrow }}</p>
+    <h2>{{ home.projects.heading }}</h2>
+    <p>{{ home.projects.text }}</p>
+    <a class="btn btn-red" href="{{ home.projects.button.url }}">{{ home.projects.button.label }}</a>
+  </div>
+</section>
+
+<p class="statement-band">{{ home.statement }}</p>
+
+{# Phase 3 continues here: testimonials, contact form, footer #}
 <div id="contact"></div>
