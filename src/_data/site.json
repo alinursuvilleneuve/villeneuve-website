@@ -19,7 +19,13 @@
   "nav": [
     {
       "label": "Home",
-      "url": "/"
+      "url": "/",
+      "children": [
+        {
+          "label": "History",
+          "url": "/history/"
+        }
+      ]
     },
     {
       "label": "Industries",

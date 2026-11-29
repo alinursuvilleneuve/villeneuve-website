@@ -1,0 +1,46 @@
+---
+layout: layouts/base.njk
+---
+{# A simple text page with an optional timeline. Used by src/history.njk. #}
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> {{ name }}</nav>
+    <h1>{{ heading }}</h1>
+    <p>{{ lead }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container story">
+    <h2>{{ intro.heading }}</h2>
+    {% for para in intro.paragraphs %}<p>{{ para }}</p>
+    {% endfor %}
+
+    {% if timeline %}
+    <ol class="timeline">
+      {% for t in timeline %}
+      <li>
+        <p class="timeline-when">{{ t.when }}</p>
+        <div>
+          <h3>{{ t.title }}</h3>
+          <p>{{ t.text }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2>{{ cta.heading }}</h2>
+      <p>{{ cta.text }}</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-red btn-lg" href="/#contact">{{ cta.button }}</a>
+      <a class="cta-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a>
+    </div>
+  </div>
+</section>
