@@ -8,7 +8,8 @@ Static site built with [Eleventy](https://www.11ty.dev/). Content lives in plain
 | Home page text | `src/_data/home.json` |
 | Page layout / header | `src/_includes/` |
 | Styles (colours at the top) | `src/assets/css/styles.css` |
-| Photos and logos | `src/assets/img/` |
+| Photos | `src/assets/img/` |
+| Logos (SVG from the official logo pack; `-white` versions for dark backgrounds) | `src/assets/img/logo/` |
 
 ## Run locally
 
@@ -24,5 +25,4 @@ The site is currently **staging**: `site.staging` is `true`, `robots.txt` blocks
 
 ## Placeholders still in use
 
-- Logo (text placeholder in `src/_includes/partials/header.njk`)
 - Hero photo (`src/_data/home.json` → `hero.photo.src`)
