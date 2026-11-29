@@ -24,32 +24,32 @@
   "intro": {
     "eyebrow": "Commercial, industrial & residential mechanical services",
     "heading": "Trusted partner since 1985.",
-    "text": "We've been at this since 1985, so there isn't much we haven't seen. That's why building owners, contractors and homeowners count on us to design, build, install, service and maintain their plumbing, heating, HVAC and refrigeration systems."
+    "text": "We've been at this since 1985, so there isn't much we haven't seen. That's why building owners, contractors and homeowners count on us to design, build, install, service and maintain their Plumbing, Heating, HVAC and Refrigeration systems."
   },
   "markets": [
     {
       "name": "Commercial",
-      "text": "Plumbing, heating, HVAC and refrigeration",
+      "text": "Plumbing, Heating, HVAC and Refrigeration",
       "url": "/commercial/"
     },
     {
       "name": "Institutional",
-      "text": "Government, healthcare and public buildings",
+      "text": "Government, Healthcare and Public Buildings",
       "url": "/institutional/"
     },
     {
       "name": "Retail, Food & Beverage",
-      "text": "Retail stores, supermarkets, restaurants and fast food",
+      "text": "Retail Stores, Supermarkets, Restaurants and Fast Food",
       "url": "/retail-food-beverage/"
     },
     {
       "name": "Industrial",
-      "text": "Plumbing, heating, HVAC, refrigeration and industrial piping",
+      "text": "Plumbing, Heating, HVAC, Refrigeration and Industrial Piping",
       "url": "/industrial/"
     },
     {
       "name": "Residential",
-      "text": "Plumbing, heating and HVAC",
+      "text": "Plumbing, Heating and HVAC",
       "url": "/residential/"
     }
   ],

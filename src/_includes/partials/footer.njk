@@ -37,11 +37,12 @@
     </div>
 
     <div>
-      <h2>Services</h2>
+      <h2>Industries</h2>
       <ul>
-        {% for item in site.nav %}{% if item.url != "/" %}
-        <li><a href="{{ item.url }}">{{ item.label }}</a></li>
-        {% endif %}{% endfor %}
+        {% for item in site.nav %}{% if item.children %}{% for c in item.children %}
+        <li><a href="{{ c.url }}">{{ c.label }}</a></li>
+        {% endfor %}{% endif %}{% endfor %}
+        <li><a href="/projects/">Projects</a></li>
       </ul>
     </div>
   </div>

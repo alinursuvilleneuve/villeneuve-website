@@ -26,19 +26,7 @@ description: Commercial, residential and industrial plumbing, heating, HVAC and 
   </div>
 </section>
 
-{% set e = home.emergency %}
-<aside class="emergency" aria-labelledby="emergency-heading">
-  <div class="container emergency-inner">
-    <div class="emergency-text">
-      <h2 id="emergency-heading">{{ e.heading }}</h2>
-      <p>{{ e.line }}</p>
-    </div>
-    <div class="emergency-call">
-      <a class="emergency-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a>
-      <p class="emergency-note">{{ e.residentialNote }}</p>
-    </div>
-  </div>
-</aside>
+{% include "partials/emergency.njk" %}
 
 {% macro photo(ph, w, hgt) %}
 {% if ph.src %}<img src="{{ ph.src }}" alt="{{ ph.alt }}" width="{{ w }}" height="{{ hgt }}" loading="lazy">

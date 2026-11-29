@@ -1,0 +1,54 @@
+---
+layout: layouts/base.njk
+---
+{# Shared layout for the industry pages (Commercial, Industrial, Residential...).
+   The words for each page live at the top of that page's own file, e.g. src/commercial.njk. #}
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> {{ name }}</nav>
+    <h1>{{ heading }}</h1>
+    <p>{{ lead }}</p>
+  </div>
+</section>
+
+{% if emergency %}{% include "partials/emergency.njk" %}{% endif %}
+
+<section class="section">
+  <div class="container intro-grid{% if not intro.photo.src %} intro-grid-single{% endif %}">
+    <div>
+      <h2>{{ intro.heading }}</h2>
+      {% for para in intro.paragraphs %}<p>{{ para }}</p>
+      {% endfor %}
+    </div>
+    {% if intro.photo.src %}
+    <div class="intro-photo"><img src="{{ intro.photo.src }}" alt="{{ intro.photo.alt }}" width="1200" height="800"></div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container">
+    <h2>{{ servicesHeading }}</h2>
+    <ul class="service-list">
+      {% for sv in services %}
+      <li>
+        <h3>{{ sv.title }}</h3>
+        <p>{{ sv.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2>{{ cta.heading }}</h2>
+      <p>{{ cta.text }}</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-red btn-lg" href="/#contact">{{ cta.button }}</a>
+      <a class="cta-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a>
+    </div>
+  </div>
+</section>

@@ -209,3 +209,77 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.12; margin: 0 0 .5em;
 .footer-bottom p { margin: 0; }
 @media (max-width: 960px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 48px; } }
+
+/* ---------- Industry pages (Commercial, Industrial, Residential...) ---------- */
+.page-hero { background: var(--navy); color: #fff; padding: clamp(36px, 5vw, 64px) 0 clamp(40px, 6vw, 72px); border-bottom: 5px solid var(--red); }
+.page-hero h1 { font-size: clamp(32px, 4.4vw, 52px); font-weight: 700; margin: 0 0 12px; text-wrap: balance; }
+.page-hero p { margin: 0; font-size: clamp(17px, 1.6vw, 20px); color: var(--sky); max-width: 44ch; }
+.page-hero :focus-visible { outline-color: #fff; }
+.breadcrumb { font-size: 14px; font-weight: 600; margin-bottom: clamp(20px, 3vw, 36px); color: var(--sky); }
+.breadcrumb a { color: #fff; text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.breadcrumb span { margin: 0 6px; }
+
+.intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.intro-grid-single { grid-template-columns: minmax(0, 760px); }
+.intro-grid p { font-size: 18px; margin: 0 0 1em; }
+.intro-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+
+.section-soft { background: var(--bg-soft); }
+.service-list { list-style: none; margin: clamp(20px, 3vw, 32px) 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(28px, 5vw, 64px); }
+.service-list li { padding: 22px 0; border-top: 1px solid #cfd7e4; }
+.service-list h3 { color: var(--red); font-size: 21px; font-weight: 700; margin-bottom: 6px; }
+.service-list p { margin: 0; font-size: 16px; line-height: 1.55; }
+
+.cta-band { background: var(--navy); color: #fff; padding: clamp(40px, 6vw, 72px) 0; }
+.cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px 48px; flex-wrap: wrap; }
+.cta-band h2 { font-size: clamp(26px, 3vw, 36px); margin-bottom: 8px; }
+.cta-band p { margin: 0; color: var(--sky); max-width: 46ch; }
+.cta-actions { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.cta-phone { font-family: var(--font-head); font-size: 26px; font-weight: 700; color: #fff; text-decoration: none; white-space: nowrap; }
+.cta-phone:hover { text-decoration: underline; text-underline-offset: 4px; }
+.cta-band :focus-visible { outline-color: #fff; }
+
+@media (max-width: 860px) {
+  .intro-grid, .service-list { grid-template-columns: 1fr; }
+}
+
+/* ---------- Menu dropdowns (Industries) ---------- */
+.site-nav .has-sub { position: relative; }
+.nav-drop-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; background: none; border: 0; border-bottom: 2px solid transparent; font: 600 15px var(--font); color: var(--ink); cursor: pointer; }
+.nav-drop-toggle:hover { color: var(--navy); }
+.nav-drop-toggle.is-current { color: var(--navy); border-bottom-color: var(--red); }
+.nav-chevron { transition: transform .15s; }
+.has-sub.is-open > .nav-drop-toggle .nav-chevron, .has-sub.is-open > .nav-split .nav-chevron { transform: rotate(180deg); }
+.nav-split { display: flex; align-items: center; justify-content: space-between; }
+.nav-split a { flex: 1; }
+.nav-drop-icon { padding: 8px 14px; }
+
+.site-nav .submenu { display: none; flex-direction: column; gap: 0; }
+.site-nav .has-sub.is-open > .submenu { display: flex; }
+.site-nav .submenu a, .site-nav .submenu .nav-drop-toggle { color: var(--navy); border-bottom: 0; }
+
+@media (min-width: 1141px) {
+  .site-nav .submenu { position: absolute; top: 100%; left: 0; min-width: 270px; padding: 8px 0; background: #fff; border-radius: 0 0 12px 12px; box-shadow: 0 14px 30px rgba(9, 48, 117, .18); z-index: 60; }
+  /* An invisible bridge so the dropdown does not close while the mouse moves down to it. */
+  .site-nav .nav-list > .has-sub > .submenu { margin-top: 14px; }
+  .site-nav .nav-list > .has-sub > .submenu::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
+  .site-nav .submenu a { padding: 12px 20px; font-size: 16px; white-space: nowrap; }
+  .site-nav .submenu a:hover, .site-nav .submenu a[aria-current="page"], .site-nav .submenu .has-sub:hover > .nav-split a { background: var(--navy); color: #fff; border-bottom: 0; }
+  .site-nav .submenu .nav-drop-icon { position: absolute; right: 0; top: 0; pointer-events: none; }
+  .site-nav .submenu .has-sub:hover > .nav-split .nav-drop-icon { color: #fff; }
+  .site-nav .submenu .nav-chevron { transform: rotate(-90deg); }
+  /* Second level opens to the side. */
+  .site-nav .submenu .submenu { top: 0; left: 100%; border-radius: 0 12px 12px 0; min-height: 100%; }
+  @media (hover: hover) {
+    .site-nav .has-sub:hover > .submenu, .site-nav .has-sub:focus-within > .submenu { display: flex; }
+  }
+}
+@media (max-width: 1140px) {
+  .nav-drop-toggle { width: 100%; justify-content: space-between; padding: 14px 4px; border-bottom: 1px solid var(--line); font-size: 17px; }
+  .nav-split { border-bottom: 1px solid var(--line); }
+  .nav-split a { border-bottom: 0 !important; }
+  .nav-split .nav-drop-toggle { width: auto; border-bottom: 0; }
+  .site-nav .submenu { padding-left: 16px; }
+  .site-nav .submenu a { font-size: 16px; padding: 12px 4px; border-bottom: 1px solid var(--line); }
+}

@@ -1,3 +1,30 @@
+{# The menu comes from "nav" in src/_data/site.json. Any item can have "children" (a dropdown),
+   and a child can have its own "children" (a second level that opens to the side). #}
+{% macro chevron() %}<svg class="nav-chevron" aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>{% endmacro %}
+
+{% macro menuItems(items, currentUrl) %}
+  {% for item in items %}
+  {% if item.children %}
+  {% set active = item.children | hasUrl(currentUrl) %}
+  <li class="has-sub">
+    {% if item.url %}
+    <span class="nav-split">
+      <a href="{{ item.url }}"{% if currentUrl == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      <button class="nav-drop-toggle nav-drop-icon" type="button" aria-expanded="false" aria-label="Show {{ item.label }} pages">{{ chevron() }}</button>
+    </span>
+    {% else %}
+    <button class="nav-drop-toggle{% if active %} is-current{% endif %}" type="button" aria-expanded="false">{{ item.label }} {{ chevron() }}</button>
+    {% endif %}
+    <ul class="submenu">
+      {{ menuItems(item.children, currentUrl) }}
+    </ul>
+  </li>
+  {% else %}
+  <li><a href="{{ item.url }}"{% if currentUrl == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+  {% endif %}
+  {% endfor %}
+{% endmacro %}
+
 <header class="site-header">
   <div class="container header-inner">
     <a class="logo" href="/">
@@ -5,10 +32,8 @@
     </a>
 
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <ul>
-        {% for item in site.nav %}
-        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
-        {% endfor %}
+      <ul class="nav-list">
+        {{ menuItems(site.nav, page.url) }}
       </ul>
       <a class="btn btn-red nav-contact" href="/#contact">Contact Us</a>
     </nav>

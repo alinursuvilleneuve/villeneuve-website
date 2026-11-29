@@ -22,16 +22,29 @@
       "url": "/"
     },
     {
-      "label": "Commercial",
-      "url": "/commercial/"
-    },
-    {
-      "label": "Industrial",
-      "url": "/industrial/"
-    },
-    {
-      "label": "Residential",
-      "url": "/residential/"
+      "label": "Industries",
+      "children": [
+        {
+          "label": "Commercial",
+          "url": "/commercial/"
+        },
+        {
+          "label": "Institutional",
+          "url": "/institutional/"
+        },
+        {
+          "label": "Retail, Food & Beverage",
+          "url": "/retail-food-beverage/"
+        },
+        {
+          "label": "Industrial",
+          "url": "/industrial/"
+        },
+        {
+          "label": "Residential",
+          "url": "/residential/"
+        }
+      ]
     },
     {
       "label": "Projects",
@@ -42,5 +55,5 @@
     "facebook": "https://www.facebook.com/profile.php?id=100065481159438",
     "linkedin": "https://ca.linkedin.com/company/villeneuve-mechanical-ltd"
   },
-  "footerBlurb": "Plumbing, heating, HVAC and refrigeration in Thunder Bay and across Northwestern Ontario since 1985."
+  "footerBlurb": "Plumbing, Heating, HVAC and Refrigeration in Thunder Bay and across Northwestern Ontario since 1985."
 }

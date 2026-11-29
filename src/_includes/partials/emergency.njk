@@ -1,0 +1,14 @@
+{# 24hr emergency strip. Shown on every page except Residential (the service is for commercial clients). #}
+{% set e = home.emergency %}
+<aside class="emergency" aria-labelledby="emergency-heading">
+  <div class="container emergency-inner">
+    <div class="emergency-text">
+      <h2 id="emergency-heading">{{ e.heading }}</h2>
+      <p>{{ e.line }}</p>
+    </div>
+    <div class="emergency-call">
+      <a class="emergency-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a>
+      <p class="emergency-note">{{ e.residentialNote }}</p>
+    </div>
+  </div>
+</aside>
