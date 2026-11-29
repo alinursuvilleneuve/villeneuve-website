@@ -1,0 +1,42 @@
+---
+layout: layouts/base.njk
+title: Mechanical Contractor in Thunder Bay & Northwestern Ontario | A. Villeneuve Mechanical
+description: Commercial, residential and industrial plumbing, heating, HVAC and refrigeration in Thunder Bay and across Northwestern Ontario since 1985. 24hr emergency service for commercial clients.
+---
+{% set h = home.hero %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Thunder Bay, Ontario · Since {{ site.founded }}</p>
+      <h1>{{ h.title }}</h1>
+      <p class="hero-sub">{{ h.subtitle }}</p>
+      <div class="hero-buttons">
+        <a class="btn btn-red btn-lg" href="{{ h.primaryButton.url }}">{{ h.primaryButton.label }}</a>
+        <a class="btn btn-outline btn-lg" href="{{ h.secondaryButton.url }}">{{ h.secondaryButton.label }}</a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      {% if h.photo.src %}
+      <img src="{{ h.photo.src }}" alt="{{ h.photo.alt }}" width="1200" height="900">
+      {% else %}
+      <div class="photo-placeholder" role="img" aria-label="{{ h.photo.alt }}">
+        <span>{{ h.photo.placeholder }}</span>
+      </div>
+      {% endif %}
+
+      {% set e = home.emergency %}
+      <aside class="emergency-card" aria-labelledby="emergency-heading">
+        <p class="emergency-tag"><span class="pulse" aria-hidden="true"></span> Day or night</p>
+        <h2 id="emergency-heading">{{ e.heading }}</h2>
+        <p>{{ e.line }}</p>
+        <a class="emergency-phone" href="tel:{{ site.phone | tel }}">{{ site.phone }}</a>
+        <p class="emergency-note">{{ e.residentialNote }}</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+{# Phase 2 continues here: "Trusted partner since 1985", service cards, client logos #}
+<div id="services"></div>
+<div id="contact"></div>

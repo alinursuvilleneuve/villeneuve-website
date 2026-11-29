@@ -1,0 +1,30 @@
+{
+  "name": "A. Villeneuve Mechanical",
+  "legalName": "A. Villeneuve Mechanical Ltd.",
+  "founded": 1985,
+  "url": "https://villeneuvemechanical.com",
+  "staging": true,
+  "phone": "807-622-5555",
+  "emails": {
+    "estimating": "estimating@villeneuvemechanical.com",
+    "service": "service@villeneuvemechanical.com"
+  },
+  "address": {
+    "street": "750 Harold Crescent",
+    "city": "Thunder Bay",
+    "province": "Ontario",
+    "country": "Canada"
+  },
+  "hours": "Monday–Friday, 8:00 AM – 4:30 PM",
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "Commercial", "url": "/commercial/" },
+    { "label": "Residential", "url": "/residential/" },
+    { "label": "Industrial", "url": "/industrial/" },
+    { "label": "Projects", "url": "/projects/" }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=100065481159438",
+    "linkedin": "https://ca.linkedin.com/company/villeneuve-mechanical-ltd"
+  }
+}

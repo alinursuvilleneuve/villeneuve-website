@@ -1,0 +1,4 @@
+# STAGING: keep search engines out until launch.
+# At launch, replace with:  User-agent: *  /  Allow: /
+User-agent: *
+Disallow: /

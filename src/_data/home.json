@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "title": "Your Mechanical Contractor in Northwestern Ontario.",
+    "subtitle": "Plumbing, Heating, HVAC & Refrigeration Done Right.",
+    "primaryButton": { "label": "Get Started", "url": "/#contact" },
+    "secondaryButton": { "label": "Our Services", "url": "/#services" },
+    "photo": {
+      "src": "",
+      "alt": "A. Villeneuve Mechanical service truck at our shop on Harold Crescent, Thunder Bay",
+      "placeholder": "Photo to come: our service truck or shop at 750 Harold Crescent"
+    }
+  },
+  "emergency": {
+    "heading": "24hr Commercial Emergency Service",
+    "line": "Emergency response day or night for our commercial and industrial clients.",
+    "residentialNote": "Residential service calls: Monday–Friday, 8:00 AM – 4:30 PM"
+  }
+}
