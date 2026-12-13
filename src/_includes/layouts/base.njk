@@ -8,6 +8,15 @@
   {% if site.staging %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta name="google-site-verification" content="6slP02XAMpYVgGrVEbLKBz4KUAAHMP9W4Y0yAq9EpEs">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/hero-service-van.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  {% include "partials/schema.njk" %}
   <link rel="icon" href="/assets/img/logo/avm-logo-icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

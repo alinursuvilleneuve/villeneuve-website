@@ -25,6 +25,6 @@ The site is **live** at https://www.villeneuvemechanical.com (domain pointed at 
 
 ## Placeholders still in use
 
-- Hero photo (`src/assets/img/hero-service-van.jpg`): temporary. The van lettering shows the old phone number 622-8835, which must not appear on the launched site. Replace or crop before launch.
+- Hero photo (`src/assets/img/hero-service-van.jpg`): the van lettering shows the old phone number 622-8835. The owner confirmed (2026-12-13) that this number still rings through, so the photo is fine to use. 807-622-5555 remains the number to use in all text.
 - Projects band photo (`src/assets/img/project-piping.jpg`): placeholder until a finished-project photo is chosen
 - Service card photos on the home page (`src/_data/home.json`): icons for now
