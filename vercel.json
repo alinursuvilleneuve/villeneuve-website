@@ -4,7 +4,22 @@
   "headers": [
     {
       "source": "/(.*)",
+      "has": [{ "type": "host", "value": "villeneuve-website.vercel.app" }],
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
     }
+  ],
+  "redirects": [
+    { "source": "/about-villeneuve-mechanical", "destination": "/history/", "permanent": true },
+    { "source": "/about-villeneuve-mechanical/", "destination": "/history/", "permanent": true },
+    { "source": "/project-gallery", "destination": "/projects/", "permanent": true },
+    { "source": "/project-gallery/", "destination": "/projects/", "permanent": true },
+    { "source": "/commercial-plumbing-thunder-bay", "destination": "/commercial/", "permanent": true },
+    { "source": "/commercial-plumbing-thunder-bay/", "destination": "/commercial/", "permanent": true },
+    { "source": "/industrial-plumbing-thunder-bay", "destination": "/industrial/", "permanent": true },
+    { "source": "/industrial-plumbing-thunder-bay/", "destination": "/industrial/", "permanent": true },
+    { "source": "/residential-plumbing-thunder-bay", "destination": "/residential/", "permanent": true },
+    { "source": "/residential-plumbing-thunder-bay/", "destination": "/residential/", "permanent": true },
+    { "source": "/contact", "destination": "/", "permanent": true },
+    { "source": "/contact/", "destination": "/", "permanent": true }
   ]
 }

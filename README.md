@@ -21,7 +21,7 @@ npm run build    # output in _site/
 
 ## Staging vs. production
 
-The site is currently **staging**: `site.staging` is `true`, `robots.txt` blocks crawlers, and `vercel.json` sends `X-Robots-Tag: noindex`. All three must be flipped at launch.
+The site is **live** at https://www.villeneuvemechanical.com (domain pointed at Vercel on 2026-12-13). `site.staging` is `false` and `robots.txt` allows crawlers. `vercel.json` still sends `X-Robots-Tag: noindex` on the `villeneuve-website.vercel.app` address only, so Google indexes just the real domain. Old WordPress addresses are redirected in `vercel.json`.
 
 ## Placeholders still in use
 

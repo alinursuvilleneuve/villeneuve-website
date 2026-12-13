@@ -2,8 +2,8 @@
   "name": "A. Villeneuve Mechanical",
   "legalName": "A. Villeneuve Mechanical Ltd.",
   "founded": 1985,
-  "url": "https://villeneuvemechanical.com",
-  "staging": true,
+  "url": "https://www.villeneuvemechanical.com",
+  "staging": false,
   "phone": "807-622-5555",
   "emails": {
     "estimating": "estimating@villeneuvemechanical.com",
